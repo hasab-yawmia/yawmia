@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#1E3A8A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="حساب اليومية">
+<meta name="description" content="حساب اليومية — حساب اليومية والسهر والفترات والجمعة والتأخير، شغال أوفلاين على الآيفون والموبايل.">
+<title>حساب اليومية</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="appbar">
+  <div class="bar">
+    <img class="logo" src="icon-512.png" alt="">
+    <div class="titles">
+      <h1>حساب اليومية</h1>
+      <span>Hasab El Yawmia</span>
+    </div>
+    <button class="iconbtn" id="themeBtn" aria-label="تبديل الوضع"></button>
+    <button class="iconbtn" id="calcBtn" aria-label="آلة حاسبة"></button>
+  </div>
+  <div class="salarywrap" id="salaryCard"></div>
+  <div id="oldBanner"></div>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabbar" id="tabbar">
+  <button data-tab="0" aria-label="الرئيسية"></button>
+  <button data-tab="1" aria-label="الأيام"></button>
+  <button data-tab="2" aria-label="التقارير"></button>
+  <button data-tab="3" aria-label="الإعدادات"></button>
+</nav>
+
+<div id="toast"></div>
+<div id="modalRoot"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
