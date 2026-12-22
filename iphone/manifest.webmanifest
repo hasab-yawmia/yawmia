@@ -1,0 +1,21 @@
+{
+  "name": "حساب اليومية",
+  "short_name": "حساب اليومية",
+  "description": "حساب اليومية والسهر والفترات والجمعة والتأخير — شغال أوفلاين على تليفونك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1220",
+  "theme_color": "#1E3A8A",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
